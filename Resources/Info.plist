@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>zh_CN</string>
+    <key>CFBundleExecutable</key>
+    <string>XrealSpatial</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.antigravity.xreal-spatial</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>XREAL Spatial</string>
+    <key>CFBundleDisplayName</key>
+    <string>XREAL 空间巨幕</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>2.1.2</string>
+    <key>CFBundleVersion</key>
+    <string>212</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>CADisableMinimumFrameDuration</key>
+    <true/>
+    <key>CADisableMinimumFrameDurationOnPhone</key>
+    <true/>
+    <key>NSScreenCaptureUsageDescription</key>
+    <string>XREAL 空间巨幕需要「屏幕录制」权限，以便通过 GPU 零拷贝将桌面或应用窗口实时投射到 AR 3D 空间中。</string>
+</dict>
+</plist>
